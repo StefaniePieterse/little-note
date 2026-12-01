@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff8f5">
+<title>A little note for you</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#fff8f5;color:#59494b;font-family:Georgia,'Times New Roman',serif}
+main{width:min(100%,460px);text-align:center;padding:48px 28px;background:#fffdfb;border:1px solid #f3dfdf;border-radius:24px;box-shadow:0 12px 35px rgba(120,75,80,.07)}
+.hearts{color:#d98e9b;font-size:20px;letter-spacing:10px}h1{margin:18px 0 28px;font-size:clamp(25px,6vw,32px);font-weight:normal}
+#message{min-height:90px;display:grid;place-items:center;font-size:clamp(24px,6vw,30px);line-height:1.4;color:#8f6570}
+.tiny{margin-top:30px;color:#b18d91;font:13px Arial,sans-serif}
+</style>
+</head>
+<body>
+<main>
+<div class="hearts" aria-hidden="true">♡ ♡ ♡</div>
+<h1>A little note for you</h1>
+<div id="message" aria-live="polite">Message 1</div>
+<div class="tiny">a little something, just for you ♡</div>
+</main>
+<script>
+const messages=["Message 1","Message 2","Message 3","Message 4","Message 5","Message 6","Message 7","Message 8","Message 9","Message 10"];
+const choice=Math.floor(Math.random()*messages.length);
+document.getElementById("message").textContent=messages[choice];
+</script>
+</body>
+</html>
